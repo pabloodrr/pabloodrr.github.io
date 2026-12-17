@@ -1,0 +1,80 @@
+:root {
+  color-scheme: dark;
+  --bg: #101215;
+  --panel: #191c20;
+  --border: #2b3036;
+  --muted: #9ba3ae;
+  --text: #f4f6f7;
+  --green: #bef576;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.6 system-ui, "Segoe UI", Roboto, sans-serif;
+}
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 48px 24px 64px;
+}
+header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 32px;
+}
+header svg {
+  width: 44px;
+  height: 44px;
+  flex: none;
+}
+header a {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 20px;
+}
+h1 {
+  font-size: 34px;
+  line-height: 1.2;
+  margin: 0 0 16px;
+}
+h2 {
+  font-size: 21px;
+  margin: 36px 0 8px;
+}
+p,
+li {
+  color: #d9dee3;
+}
+.lead {
+  font-size: 19px;
+  color: var(--text);
+}
+a {
+  color: var(--green);
+}
+ul {
+  padding-left: 22px;
+}
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 4px 22px;
+  margin: 24px 0;
+}
+footer {
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 15px;
+}
+footer a {
+  color: var(--muted);
+}
